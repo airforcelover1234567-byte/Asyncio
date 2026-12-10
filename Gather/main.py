@@ -7,7 +7,11 @@ async def name_search(name,delay):
     return name
 
 async def main():
-    task1=asyncio.create_task(name_search())
+    results=await asyncio.gather(
+    name_search(name1,delay1),
+    name_search(name2,delay2)
+    )
+    print(results)
 
 class Validate(BaseModel):
     name1: str
@@ -25,3 +29,4 @@ user_details=Validate(
     delay1=delay1,
     delay2=delay2
 )
+asyncio.run(main())

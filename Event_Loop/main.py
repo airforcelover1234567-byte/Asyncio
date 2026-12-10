@@ -19,3 +19,5 @@ delay=int(input("Enter the delay you need in your func: "))
 
 user=delay_entry(delay=delay)
 asyncio.run(main())
+
+#Asyncio runs the mai coroutine of the event loop

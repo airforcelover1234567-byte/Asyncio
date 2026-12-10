@@ -15,8 +15,8 @@ async def get_username(name)-> str:
     await asyncio.sleep(1)
     return name
 
-async def useranme():
+async def username():
     username=await get_username("Rounak")
     print(username)
 
-asyncio.run(useranme())
+asyncio.run(username())

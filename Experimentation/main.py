@@ -12,7 +12,7 @@ async def loop(delay):
 async def main():
     await asyncio.gather(
         first(name,delay),
-        loop(delay)
+        loop(1000000)
     )
 
 name=str(input("Enter the name of the task: "))

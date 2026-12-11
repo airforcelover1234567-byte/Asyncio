@@ -6,8 +6,8 @@ async def say_after(query,delay):
 
 async def main():
     async with asyncio.TaskGroup() as tg:
-        task1=asyncio.create_task(say_after("Hello",2))
-        task2=asyncio.create_task(say_after("Hi",3))
+        task1=tg.create_task(say_after("Hello",2))
+        task2=tg.create_task(say_after("Hi",3))
 
         print("Process Started")
         await task1

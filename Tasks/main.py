@@ -12,6 +12,6 @@ async def main():
     await asyncio.sleep(2)
     print("Still doing other work")
     result= await task
-    print("Result")
+    print(result)
 
 asyncio.run(main())

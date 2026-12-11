@@ -10,7 +10,7 @@ async def investigate(query):
     return ans_choice
 
 async def main():
-    async with asyncio.TaskGroup as tg:
+    async with asyncio.TaskGroup() as tg:
         task1=tg.create_task(investigate("Security Room"))
         task2=tg.create_task(investigate("Drawing Room"))
         task3=tg.create_task(investigate("Bed Room"))
